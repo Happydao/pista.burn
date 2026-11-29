@@ -17,7 +17,7 @@
       "status": "active"
     }
   ],
-  "updatedAt": "2026-11-29T17:41:15.219Z",
+  "updatedAt": "2026-11-29T23:59:15.528Z",
   "scans": {
     "5G62fW1BuK6k9B6sGwvTBtoKRPseshj9SSYPzudSPUYE": {
       "cursor": "4Wx9bV8GHzphAiJF79kcAgoeNJSY2TXCTU5UdCCMfPd24PXN9eKBi6sxkR1GbNUP1FTUsfXE4TPorQ4b6mXZ1Xsy",
@@ -25,22 +25,32 @@
       "complete": true
     },
     "3jqkDWcqKoxrh2u3ttdwXus2PZt7grGnS3bGsFnCq579": {
-      "cursor": "6cr2FKLVhqsNp4tgNMbakyYvaKGB3x69E57AiSzbYFCMDBbpsoEkc12ANiudkM4b9VE23rh6KuLzXgNF1ps6Ebt",
+      "cursor": "4czfQEJmLnh9NEWgpT8tbGyVPqq28Ats4Wdf8tNTJpKBXhHeknxFhjW9X6HqLFyT9f4L8LgYXaAj5CX31DV733aF",
       "backfillBefore": "5xJoawrVr2krMaQL4Gfwd8YJdgb59eoPA97VQERNigMBxwULKbiB69gYZ4LMF9cbiZiBGNV7f94evCSXqMCaxSgk",
       "complete": true
     }
   },
   "stats": {
-    "burnCount": 15,
-    "totalBurned": "45440.958333",
-    "currentSupply": "499927725.07824744",
+    "burnCount": 16,
+    "totalBurned": "50040.958333",
+    "currentSupply": "499923125.07824744",
     "preBurnSupply": "499973166.03658044",
-    "burnedPercent": 0.009,
+    "burnedPercent": 0.01,
     "priceUsd": 0.0001047,
     "priceUrl": "https://dexscreener.com/solana/5ml6tkr2m3gtcteol9ppkrqpv7pj8bsrvwfu9ztnft9k",
-    "burnedValueUsd": 4.7576683374651
+    "burnedValueUsd": 5.2392883374651005
   },
   "burns": [
+    {
+      "id": "64XTth6G9HmapVM9i9sQEnbdLAC6aBBn7SibPzpCVqw6ckWpKvA8SCL1BXPFCVdCW2D7fdps43UxiijjuEwhzM92:0",
+      "signature": "64XTth6G9HmapVM9i9sQEnbdLAC6aBBn7SibPzpCVqw6ckWpKvA8SCL1BXPFCVdCW2D7fdps43UxiijjuEwhzM92",
+      "burner": "3jqkDWcqKoxrh2u3ttdwXus2PZt7grGnS3bGsFnCq579",
+      "amountRaw": "460000000000",
+      "amount": "4600",
+      "timestamp": "2026-11-29T23:05:52.000Z",
+      "slot": 475536944,
+      "url": "https://solscan.io/tx/64XTth6G9HmapVM9i9sQEnbdLAC6aBBn7SibPzpCVqw6ckWpKvA8SCL1BXPFCVdCW2D7fdps43UxiijjuEwhzM92"
+    },
     {
       "id": "4R2bWFDd2XU7km535SBNgURzGyF1EjT9ZKb3DHS3U2JYS1RdShYN266TLcEaQ9keeCnCVxavVhS8csdHAV8Yz5HW:0",
       "signature": "4R2bWFDd2XU7km535SBNgURzGyF1EjT9ZKb3DHS3U2JYS1RdShYN266TLcEaQ9keeCnCVxavVhS8csdHAV8Yz5HW",
