@@ -17,7 +17,7 @@
       "status": "active"
     }
   ],
-  "updatedAt": "2026-12-01T10:43:20.269Z",
+  "updatedAt": "2026-12-02T08:49:07.209Z",
   "scans": {
     "5G62fW1BuK6k9B6sGwvTBtoKRPseshj9SSYPzudSPUYE": {
       "cursor": "4Wx9bV8GHzphAiJF79kcAgoeNJSY2TXCTU5UdCCMfPd24PXN9eKBi6sxkR1GbNUP1FTUsfXE4TPorQ4b6mXZ1Xsy",
@@ -25,7 +25,7 @@
       "complete": true
     },
     "3jqkDWcqKoxrh2u3ttdwXus2PZt7grGnS3bGsFnCq579": {
-      "cursor": "5k8eChcSNq3BeSKRXAQqgsieJoevehvxB6ETVwz86bQbyZ1QqPTi6iGHkYesxYUabnR8P5yy29x8SJMhnQsqKFyH",
+      "cursor": "RC3Ghs9XyBRQmtvHKuayi4TC8yRNrbwxUnP6wtb7DxfD9N3HprChZdKHZ6b8oUU5kraALrfGace3gkSRfPdGELL",
       "backfillBefore": "5xJoawrVr2krMaQL4Gfwd8YJdgb59eoPA97VQERNigMBxwULKbiB69gYZ4LMF9cbiZiBGNV7f94evCSXqMCaxSgk",
       "complete": true
     }
@@ -36,9 +36,9 @@
     "currentSupply": "499923125.07824744",
     "preBurnSupply": "499973166.03658044",
     "burnedPercent": 0.01,
-    "priceUsd": 0.0001062,
+    "priceUsd": 0.0001067,
     "priceUrl": "https://dexscreener.com/solana/5ml6tkr2m3gtcteol9ppkrqpv7pj8bsrvwfu9ztnft9k",
-    "burnedValueUsd": 5.314349774964601
+    "burnedValueUsd": 5.339370254131101
   },
   "burns": [
     {
