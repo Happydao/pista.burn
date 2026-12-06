@@ -17,7 +17,7 @@
       "status": "active"
     }
   ],
-  "updatedAt": "2026-12-06T16:59:18.605Z",
+  "updatedAt": "2026-12-06T23:14:46.599Z",
   "scans": {
     "5G62fW1BuK6k9B6sGwvTBtoKRPseshj9SSYPzudSPUYE": {
       "cursor": "4Wx9bV8GHzphAiJF79kcAgoeNJSY2TXCTU5UdCCMfPd24PXN9eKBi6sxkR1GbNUP1FTUsfXE4TPorQ4b6mXZ1Xsy",
@@ -25,22 +25,32 @@
       "complete": true
     },
     "3jqkDWcqKoxrh2u3ttdwXus2PZt7grGnS3bGsFnCq579": {
-      "cursor": "3JbELMykV8xxSFNER1ncy9KsaXeHMdkJpTFbPhYfwbgw1j5tz229nFNsGpwqXcb9mxXKMznJ1iMR2ety3QXNvqn3",
+      "cursor": "5nGntSnnWnitpMcQSVZTEU8AdESCCf7Aex6okEpRGbwnGJduPtDSPUvZRyxqiitNzpyZn33zimrefNTpWDw3U1Zo",
       "backfillBefore": "5xJoawrVr2krMaQL4Gfwd8YJdgb59eoPA97VQERNigMBxwULKbiB69gYZ4LMF9cbiZiBGNV7f94evCSXqMCaxSgk",
       "complete": true
     }
   },
   "stats": {
-    "burnCount": 16,
-    "totalBurned": "50040.958333",
-    "currentSupply": "499923125.07824744",
+    "burnCount": 17,
+    "totalBurned": "64340.958333",
+    "currentSupply": "499908825.07824744",
     "preBurnSupply": "499973166.03658044",
-    "burnedPercent": 0.01,
-    "priceUsd": 0.00007525,
+    "burnedPercent": 0.0128,
+    "priceUsd": 0.0000794,
     "priceUrl": "https://dexscreener.com/solana/5ml6tkr2m3gtcteol9ppkrqpv7pj8bsrvwfu9ztnft9k",
-    "burnedValueUsd": 3.76558211455825
+    "burnedValueUsd": 5.108672091640201
   },
   "burns": [
+    {
+      "id": "27iNiztk3VMSDMbMVrcDeL7g6TE1855otEjtspkeDcYz7Cd5zwaws6RYvjwuMHoZn4EVx2BvkHdow5gbGqqSYdTr:0",
+      "signature": "27iNiztk3VMSDMbMVrcDeL7g6TE1855otEjtspkeDcYz7Cd5zwaws6RYvjwuMHoZn4EVx2BvkHdow5gbGqqSYdTr",
+      "burner": "3jqkDWcqKoxrh2u3ttdwXus2PZt7grGnS3bGsFnCq579",
+      "amountRaw": "1430000000000",
+      "amount": "14300",
+      "timestamp": "2026-12-06T23:05:22.000Z",
+      "slot": 478360677,
+      "url": "https://solscan.io/tx/27iNiztk3VMSDMbMVrcDeL7g6TE1855otEjtspkeDcYz7Cd5zwaws6RYvjwuMHoZn4EVx2BvkHdow5gbGqqSYdTr"
+    },
     {
       "id": "64XTth6G9HmapVM9i9sQEnbdLAC6aBBn7SibPzpCVqw6ckWpKvA8SCL1BXPFCVdCW2D7fdps43UxiijjuEwhzM92:0",
       "signature": "64XTth6G9HmapVM9i9sQEnbdLAC6aBBn7SibPzpCVqw6ckWpKvA8SCL1BXPFCVdCW2D7fdps43UxiijjuEwhzM92",
