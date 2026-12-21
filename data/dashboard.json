@@ -17,7 +17,7 @@
       "status": "active"
     }
   ],
-  "updatedAt": "2026-12-20T22:15:51.612Z",
+  "updatedAt": "2026-12-21T01:58:07.701Z",
   "scans": {
     "5G62fW1BuK6k9B6sGwvTBtoKRPseshj9SSYPzudSPUYE": {
       "cursor": "4Wx9bV8GHzphAiJF79kcAgoeNJSY2TXCTU5UdCCMfPd24PXN9eKBi6sxkR1GbNUP1FTUsfXE4TPorQ4b6mXZ1Xsy",
@@ -25,22 +25,32 @@
       "complete": true
     },
     "3jqkDWcqKoxrh2u3ttdwXus2PZt7grGnS3bGsFnCq579": {
-      "cursor": "4B7356Bq34QE9YUBiEXRTEj2yy8RUkzSyy32en3NEyc5MgjwQ4S5iqwBNuDsvXFzn9RoL53aeUg4VzLL1ukiRuiy",
+      "cursor": "52v1JPftCDG9tErbem6ugH9SgmdRJpA7Kco36in2yZEZwZFsMvJkfeUBjSCeFbcoxyjs5fMkTubMB7yPcBHaSTwi",
       "backfillBefore": "5xJoawrVr2krMaQL4Gfwd8YJdgb59eoPA97VQERNigMBxwULKbiB69gYZ4LMF9cbiZiBGNV7f94evCSXqMCaxSgk",
       "complete": true
     }
   },
   "stats": {
-    "burnCount": 18,
-    "totalBurned": "65440.958333",
-    "currentSupply": "499907725.07824744",
+    "burnCount": 19,
+    "totalBurned": "67240.958333",
+    "currentSupply": "499905925.07824744",
     "preBurnSupply": "499973166.03658044",
-    "burnedPercent": 0.013,
+    "burnedPercent": 0.0134,
     "priceUsd": 0.00005918,
     "priceUrl": "https://dexscreener.com/solana/5ml6tkr2m3gtcteol9ppkrqpv7pj8bsrvwfu9ztnft9k",
-    "burnedValueUsd": 3.87279591414694
+    "burnedValueUsd": 3.97931991414694
   },
   "burns": [
+    {
+      "id": "2TotQhmBaY5CBxLN7vQUrivttvAC147g1CYmFyWXMcMzHAZH2LLD9yr3unHoZFK6HvgM3RZKaz9pLG6ukCPiALQu:0",
+      "signature": "2TotQhmBaY5CBxLN7vQUrivttvAC147g1CYmFyWXMcMzHAZH2LLD9yr3unHoZFK6HvgM3RZKaz9pLG6ukCPiALQu",
+      "burner": "3jqkDWcqKoxrh2u3ttdwXus2PZt7grGnS3bGsFnCq579",
+      "amountRaw": "180000000000",
+      "amount": "1800",
+      "timestamp": "2026-12-20T23:05:50.000Z",
+      "slot": 483978196,
+      "url": "https://solscan.io/tx/2TotQhmBaY5CBxLN7vQUrivttvAC147g1CYmFyWXMcMzHAZH2LLD9yr3unHoZFK6HvgM3RZKaz9pLG6ukCPiALQu"
+    },
     {
       "id": "4jRTyqvCZGeaxKoVxzT8ikmZ2rz7eD2jHf4f8zTfkhnHwWG3avCeAg2fMYXweZM4z9hezVPeG2Pap6zorNN75PvG:0",
       "signature": "4jRTyqvCZGeaxKoVxzT8ikmZ2rz7eD2jHf4f8zTfkhnHwWG3avCeAg2fMYXweZM4z9hezVPeG2Pap6zorNN75PvG",
