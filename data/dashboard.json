@@ -17,7 +17,7 @@
       "status": "active"
     }
   ],
-  "updatedAt": "2026-12-27T20:33:57.834Z",
+  "updatedAt": "2026-12-28T00:55:53.981Z",
   "scans": {
     "5G62fW1BuK6k9B6sGwvTBtoKRPseshj9SSYPzudSPUYE": {
       "cursor": "4Wx9bV8GHzphAiJF79kcAgoeNJSY2TXCTU5UdCCMfPd24PXN9eKBi6sxkR1GbNUP1FTUsfXE4TPorQ4b6mXZ1Xsy",
@@ -25,22 +25,32 @@
       "complete": true
     },
     "3jqkDWcqKoxrh2u3ttdwXus2PZt7grGnS3bGsFnCq579": {
-      "cursor": "52v1JPftCDG9tErbem6ugH9SgmdRJpA7Kco36in2yZEZwZFsMvJkfeUBjSCeFbcoxyjs5fMkTubMB7yPcBHaSTwi",
+      "cursor": "5j6jpRysZFKTY8WUqTQ9boRhcR4uaMKDkDfNxmkVMeZDWay8U4x3Wt3xHjhprVhQTt88yyUZgdmWeS91vNfVp8eN",
       "backfillBefore": "5xJoawrVr2krMaQL4Gfwd8YJdgb59eoPA97VQERNigMBxwULKbiB69gYZ4LMF9cbiZiBGNV7f94evCSXqMCaxSgk",
       "complete": true
     }
   },
   "stats": {
-    "burnCount": 19,
-    "totalBurned": "67240.958333",
-    "currentSupply": "499905925.07824744",
+    "burnCount": 20,
+    "totalBurned": "68240.958333",
+    "currentSupply": "499904925.07824744",
     "preBurnSupply": "499973166.03658044",
-    "burnedPercent": 0.0134,
+    "burnedPercent": 0.0136,
     "priceUsd": null,
     "priceUrl": null,
     "burnedValueUsd": null
   },
   "burns": [
+    {
+      "id": "3iMaxuNT1wqZroA7to7aSti15jLeRUt2Vf9o6wfGwKoSXqYqbdXG5uaz8o63GqMrvMy6SnYHmXobcPiUeRCypYeH:0",
+      "signature": "3iMaxuNT1wqZroA7to7aSti15jLeRUt2Vf9o6wfGwKoSXqYqbdXG5uaz8o63GqMrvMy6SnYHmXobcPiUeRCypYeH",
+      "burner": "3jqkDWcqKoxrh2u3ttdwXus2PZt7grGnS3bGsFnCq579",
+      "amountRaw": "100000000000",
+      "amount": "1000",
+      "timestamp": "2026-12-27T23:05:39.000Z",
+      "slot": 486773662,
+      "url": "https://solscan.io/tx/3iMaxuNT1wqZroA7to7aSti15jLeRUt2Vf9o6wfGwKoSXqYqbdXG5uaz8o63GqMrvMy6SnYHmXobcPiUeRCypYeH"
+    },
     {
       "id": "2TotQhmBaY5CBxLN7vQUrivttvAC147g1CYmFyWXMcMzHAZH2LLD9yr3unHoZFK6HvgM3RZKaz9pLG6ukCPiALQu:0",
       "signature": "2TotQhmBaY5CBxLN7vQUrivttvAC147g1CYmFyWXMcMzHAZH2LLD9yr3unHoZFK6HvgM3RZKaz9pLG6ukCPiALQu",
